@@ -1,0 +1,2 @@
+# 健康提醒 - 零第三方依赖，仅需 Python 标准库（tkinter / json）
+# Windows 安装官方 Python 3.8+ 后可直接运行: python main.py
